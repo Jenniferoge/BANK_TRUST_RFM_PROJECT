@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+fastapi
+uvicorn
+requests
+streamlit
+seaborn
+matplotlib
+openai
+python-dotenv
+sqlalchemy

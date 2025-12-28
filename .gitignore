@@ -1,0 +1,15 @@
+bank_env
+Data/[]
+env
+
+
+# configure git
+git config --global user.name "Jenniferoge"
+git config --global user.email "Jenniferoge83@gmail.com"
+
+# initialize repository
+git init
+
+
+# Add AND Commit
+git add .
